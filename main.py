@@ -1,4 +1,3 @@
-how to run this: 
 from fastapi import FastAPI
 import requests
 import math
